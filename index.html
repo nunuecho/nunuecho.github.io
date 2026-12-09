@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shanshan Jiang 的个人学术主页。研究兴趣包括计算化学、物理化学、催化剂与半导体模拟。">
+  <meta name="theme-color" content="#f6f9fa">
+  <title>Shanshan Jiang · 计算化学与材料研究</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳至正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Shanshan Jiang 主页">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M18 4 30 11v14l-12 7-12-7V11Z" stroke="currentColor" stroke-width="1.5"/><path d="m6 11 12 7 12-7M18 18v14" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="3.5" fill="currentColor"/></svg>
+        <span data-name>Shanshan Jiang</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航" data-nav-label>
+        <a href="#research" data-i18n="navResearch">研究</a>
+        <a href="#work" data-i18n="navWork">成果与代码</a>
+        <a href="#contact" data-i18n="navContact">交流</a>
+      </nav>
+      <button class="language-toggle" type="button" id="language-toggle" aria-label="Switch to English" title="Switch to English"><span aria-hidden="true">中 / EN</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-role>博士研究生</span><span class="affiliation" data-affiliation hidden></span></p>
+        <h1 id="hero-title" data-name>Shanshan Jiang</h1>
+        <p class="hero-statement" data-i18n="heroStatement">计算连接<br>化学与材料。</p>
+        <p class="hero-description" data-intro>我的研究兴趣涵盖计算化学、物理化学、催化剂与半导体模拟。在这里，分享科研成果、代码与学习记录，也期待与同行交流。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#research" data-i18n="explore">了解研究方向</a>
+          <a class="button button-outline" data-github href="https://github.com/nunuecho" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.59 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16A10.8 10.8 0 0 1 12 6.14c.96 0 1.92.13 2.82.38 2.15-1.46 3.09-1.16 3.09-1.16.62 1.55.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.34-2.64 5.3-5.16 5.58.41.35.77 1.03.77 2.08v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg><span>GitHub</span></a>
+        </div>
+        <div class="profile-links" id="profile-links" hidden></div>
+      </div>
+
+      <figure class="science-figure">
+        <svg class="lattice" viewBox="0 0 550 520" role="img" aria-labelledby="lattice-title lattice-description">
+          <title id="lattice-title">原子结构示意</title>
+          <desc id="lattice-description">由青绿色与蓝色节点连接而成的抽象晶格，仅作为化学与材料研究的视觉示意。</desc>
+          <defs>
+            <radialGradient id="halo"><stop offset="0" stop-color="#d7efeb" stop-opacity=".7"/><stop offset="1" stop-color="#edf5f5" stop-opacity="0"/></radialGradient>
+            <linearGradient id="bond" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7ba7ad"/><stop offset="1" stop-color="#4b757f"/></linearGradient>
+            <radialGradient id="atom-teal" cx=".34" cy=".3"><stop stop-color="#70c2b6"/><stop offset=".7" stop-color="#318d84"/><stop offset="1" stop-color="#207269"/></radialGradient>
+            <radialGradient id="atom-blue" cx=".32" cy=".25"><stop stop-color="#98baca"/><stop offset=".7" stop-color="#577d95"/><stop offset="1" stop-color="#38586f"/></radialGradient>
+            <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#a9bec4" opacity=".45"/></pattern>
+          </defs>
+          <rect width="550" height="520" fill="url(#dots)"/>
+          <ellipse cx="290" cy="275" rx="246" ry="225" fill="url(#halo)"/>
+          <g stroke="#bed1d7" fill="none" stroke-width="1" opacity=".7"><ellipse cx="280" cy="268" rx="211" ry="199"/><ellipse cx="280" cy="268" rx="153" ry="199" transform="rotate(-35 280 268)" stroke-dasharray="4 7"/></g>
+          <g stroke="#87aab3" stroke-width="1" fill="none" opacity=".65"><path d="m123 197 137-77 164 86-139 85Z" stroke-dasharray="4 6"/><path d="m123 197 7 154 155 87 139-86V206M285 291v147M260 120v157" stroke-dasharray="4 6"/></g>
+          <g stroke="url(#bond)" stroke-width="4" stroke-linecap="round" fill="none" opacity=".72"><path d="m194 158 76 43 76-43M270 201v91l-78 45-76-44v-89l78-46v89l76 45 77-45v-89l76 44v91l-76 44-77-45M116 204l78 43M347 247l76-45M192 337v88l78 44 77-45v-87M270 380l-78-43M270 380l77-43M270 380v89"/></g>
+          <g fill="url(#atom-blue)"><circle cx="194" cy="158" r="11"/><circle cx="346" cy="158" r="11"/><circle cx="116" cy="293" r="11"/><circle cx="423" cy="293" r="11"/><circle cx="192" cy="425" r="11"/><circle cx="347" cy="424" r="11"/></g>
+          <g fill="url(#atom-teal)"><circle cx="270" cy="201" r="17"/><circle cx="116" cy="204" r="14"/><circle cx="423" cy="202" r="14"/><circle cx="194" cy="247" r="15"/><circle cx="347" cy="247" r="15"/><circle cx="270" cy="292" r="22"/><circle cx="192" cy="337" r="16"/><circle cx="347" cy="337" r="16"/><circle cx="270" cy="380" r="15"/><circle cx="270" cy="469" r="12"/></g>
+          <g fill="#57757e" font-family="ui-monospace,monospace" font-size="12"><text x="55" y="88">CHEMISTRY</text><text x="374" y="440">MATERIALS</text></g>
+          <g stroke="#91acb4" stroke-width="1" fill="none"><path d="M57 101h65l44 38"/><path d="M370 424h50v-45"/></g>
+          <path d="M39 22H22v17M511 22h17v17M22 481v17h17M511 498h17v-17" stroke="#8cabb1" stroke-width="1" fill="none"/>
+        </svg>
+        <figcaption><span class="figure-rule" aria-hidden="true"></span><span data-i18n="figureCaption">结构示意 · 非计算结果</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="research-section" id="research" aria-labelledby="research-title">
+      <div class="section-shell research-layout">
+        <div class="section-intro">
+          <p class="eyebrow" data-i18n="researchEyebrow">RESEARCH INTERESTS</p>
+          <h2 id="research-title" data-i18n="researchTitle">研究方向</h2>
+          <p data-i18n="researchIntro">围绕化学、反应与材料，探索计算模拟中的问题与联系。</p>
+        </div>
+        <div class="research-topics">
+          <article class="topic">
+            <svg viewBox="0 0 50 50" fill="none" aria-hidden="true"><path d="m12 32 12-19 14 20M12 32h26"/><circle cx="12" cy="32" r="5"/><circle cx="24" cy="13" r="5"/><circle cx="38" cy="33" r="5"/></svg>
+            <div><h3 data-i18n="topicChemistry">计算化学</h3><p class="topic-english">Computational chemistry</p><p data-i18n="topicChemistryBody">以计算为工具，研究化学体系与性质。</p></div>
+          </article>
+          <article class="topic">
+            <svg viewBox="0 0 50 50" fill="none" aria-hidden="true"><path d="M8 9v32h35M11 33c8 0 8-19 16-19s8 14 16 14"/><path d="M11 33h30" stroke-dasharray="2 4"/></svg>
+            <div><h3 data-i18n="topicPhysical">物理化学</h3><p class="topic-english">Physical chemistry</p><p data-i18n="topicPhysicalBody">关注化学现象背后的物理规律。</p></div>
+          </article>
+          <article class="topic">
+            <svg viewBox="0 0 50 50" fill="none" aria-hidden="true"><path d="M5 35h40M5 43h40M14 35l10-16 12 16"/><circle cx="24" cy="15" r="5"/><circle cx="10" cy="35" r="3"/><circle cx="25" cy="35" r="3"/><circle cx="40" cy="35" r="3"/></svg>
+            <div><h3 data-i18n="topicCatalysis">催化剂</h3><p class="topic-english">Catalysts</p><p data-i18n="topicCatalysisBody">探索催化材料与化学反应之间的联系。</p></div>
+          </article>
+          <article class="topic">
+            <svg viewBox="0 0 50 50" fill="none" aria-hidden="true"><path d="M11 12h28v28H11ZM11 12l28 28M39 12 11 40"/><circle cx="11" cy="12" r="4"/><circle cx="39" cy="12" r="4"/><circle cx="11" cy="40" r="4"/><circle cx="39" cy="40" r="4"/><circle cx="25" cy="26" r="5"/></svg>
+            <div><h3 data-i18n="topicSemiconductors">半导体模拟</h3><p class="topic-english">Semiconductor simulations</p><p data-i18n="topicSemiconductorsBody">通过模拟研究半导体材料。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell work-section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="workEyebrow">RESEARCH & OPEN WORK</p><h2 id="work-title" data-i18n="workTitle">成果与代码</h2></div>
+        <p data-i18n="workIntro">把研究成果、代码与相关记录连接起来。</p>
+      </div>
+      <div class="work-block">
+        <div class="work-label"><h3 data-i18n="publicationsTitle">研究成果</h3><span data-i18n="publicationsSubtitle">Publications & research</span></div>
+        <div id="publications-list" class="entry-list"><p class="empty-note" data-i18n="publicationsEmpty">研究成果整理后将在这里更新。</p></div>
+      </div>
+      <div class="work-block">
+        <div class="work-label"><h3 data-i18n="projectsTitle">代码与资源</h3><span data-i18n="projectsSubtitle">Code & resources</span></div>
+        <div><div id="projects-list" class="entry-list"><p class="empty-note" data-i18n="projectsEmpty">项目与代码资源将陆续整理。你也可以访问我的 GitHub 主页。</p></div><a class="text-link github-work-link" data-github href="https://github.com/nunuecho" target="_blank" rel="noopener noreferrer"><span data-i18n="visitGithub">访问 GitHub</span><span class="link-caption" data-username>@nunuecho</span></a></div>
+      </div>
+      <div class="work-block notes-block" id="notes-block" hidden>
+        <div class="work-label"><h3 data-i18n="notesTitle">研究笔记</h3><span data-i18n="notesSubtitle">Notes & learning</span></div>
+        <div id="notes-list" class="entry-list"></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-layout">
+        <div><p class="eyebrow" data-i18n="contactEyebrow">LET'S CONNECT</p><h2 id="contact-title" data-i18n="contactTitle">让交流延续研究。</h2><p data-i18n="contactIntro">欢迎围绕计算化学、催化与半导体模拟交流想法、方法和代码。</p></div>
+        <div class="contact-actions"><a id="email-link" class="button button-primary" hidden></a><a class="button button-outline" data-github href="https://github.com/nunuecho" target="_blank" rel="noopener noreferrer" data-i18n="findGithub">在 GitHub 找到我</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell"><p><span>© </span><span id="current-year">2026</span> <span data-name>Shanshan Jiang</span></p><p data-i18n="footer">化学 · 材料 · 计算</p><a href="#home" data-i18n="backTop">回到顶部</a></footer>
+  <noscript><p class="noscript-note">页面的基本内容可直接阅读。开启 JavaScript 后可切换语言并显示完整的个人内容配置。</p></noscript>
+</body>
+</html>

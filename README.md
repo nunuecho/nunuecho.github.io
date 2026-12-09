@@ -3,10 +3,10 @@
 为 GitHub Pages 准备的中英双语静态学术主页。使用原生 HTML、CSS 和 JavaScript，无需安装 GitHub Desktop、Node.js 或网页框架即可通过 GitHub 网页更新。
 
 - GitHub 账号：[nunuecho](https://github.com/nunuecho)
-- 计划使用的仓库：`nunuecho.github.io`
-- 发布后的目标网址：`https://nunuecho.github.io/`
+- 网站仓库：`nunuecho.github.io`
+- 网站地址：`https://nunuecho.github.io/`
 
-上面的目标网址不代表已经发布；以 GitHub 仓库 Settings → Pages 显示的成功状态为准。
+首次部署及日后更新的状态可在 GitHub 仓库 Settings → Pages 查看。
 
 ## 修改内容
 
@@ -16,7 +16,7 @@
 - `styles.css`：字体、颜色和响应式布局。
 - `site.js`：语言切换及内容渲染。
 - `content.js`：个人资料及成果内容。
-- `assets/`：站点图标等静态素材。
+- `favicon.svg`：晶格风格的站点图标。
 - `.nojekyll`：让 GitHub Pages 直接发布静态文件。
 
 配置对象中的注释给出了具体字段及条目格式。修改 JavaScript 时保留引号、逗号和括号；双语内容分别填写 `zh` 和 `en`。姓名或研究简介大幅调整时，同时更新 `index.html` 中的页面标题和描述。
@@ -29,7 +29,7 @@
 
 1. 登录 GitHub，确认当前账号是 `nunuecho`。
 2. 新建公开仓库 `nunuecho.github.io`，默认分支使用 `main`。
-3. 将本目录内的文件和 `assets` 文件夹上传到仓库根目录。`index.html` 应直接位于根目录，不要额外套一层 `academic-site` 文件夹，也不要只上传压缩包。
+3. 将本目录内的全部文件上传到仓库根目录。`index.html` 应直接位于根目录，不要额外套一层 `academic-site` 文件夹，也不要只上传压缩包。
 4. 进入 **Settings → Pages → Build and deployment**。
 5. Source 选择 **Deploy from a branch**，分支选择 **main**，目录选择 **/(root)**，保存。
 6. 等待发布完成，然后打开 Pages 页面提供的 **Visit site** 链接。检查中英切换、手机显示及所有公开链接。
